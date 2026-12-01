@@ -161,8 +161,8 @@ python illumination2flux.py
 
 ```text
 Hasler, S. N., Greenbaum, A. Z., Bryden, G., Bailey, V. B., Llop-Sayson, J., Lane, E., Limbach, M. A., 
-Pearce, L., Ingalls, J., and Lowrance, P. (2026) Entering the Era of Circumplanetary Ring Detection with Direct Imaging.
-ApJ, 1012(1), 8.
+Pearce, L., Ingalls, J., and Lowrance, P. (2026) Entering the Era of Circumplanetary Ring
+Detection with Direct Imaging. ApJ, 1012(1), 8.
 ```
 
 *and the spectral datasets used by the model:*
